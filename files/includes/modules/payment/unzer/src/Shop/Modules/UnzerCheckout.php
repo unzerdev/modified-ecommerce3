@@ -20,7 +20,7 @@ $html = (function() {
             'unzerPaymentPageId' => $payPage->getId(),
             'unzerPublicKey'=>UnzerConfigHelper::getPublicKey(),
             'locale' => $_SESSION['language_code'] ?? 'en',
-            'checkoutPaymentUrl' => xtc_href_link('checkout_payment.php', '', 'SSL'),
+            'checkoutPaymentUrl' => xtc_href_link('checkout_payment.php', 'payment_error='.\UnzerConstants::MODULE_NAME, 'SSL'),
             'checkoutProcessUrl' => xtc_href_link('checkout_process.php', '', 'SSL'),
         ];
         $moduleSmarty->assign($data);
